@@ -1,0 +1,118 @@
+/*Estilos generales para los títulos de cada página*/
+.header {
+    font-family: comic sans-serif; /*Fuente comic sans-serif de Google*/
+    font-size: 20px; /*Tamaño de la letra*/
+    color: #0a0a0a; /*Color de la letra*/
+    text-align: center; /* Alinea los elementos hijos verticalmente en el centro del cuerpo */
+    width: 100%; /*Ancho completo del container*/
+    
+}
+
+/* Estilos generales para el cuerpo de las páginas */
+body {
+    transition: background-color 0.5s ease; /* Efecto de animación cuando cambia el color de fondo */
+    font-family: 'Roboto', Arial, sans-serif; /* Fuente Roboto de Google Fonts, o Arial, o sans-serif */
+    background-color: #97b8c4; /* Color de fondo azul claro */
+    margin: 0; /* Elimina los márgenes predeterminados del cuerpo del documento. */
+    padding: 0; /* Elimina el relleno predeterminado del cuerpo del documento */
+    display: flex; /* Activa el modelo de caja flexible (Flexbox) para el cuerpo del documento */
+    justify-content: center; /* Alinea los elementos hijos horizontalmente en el centro del cuerpo */
+    align-items: center; /* Alinea los elementos hijos verticalmente en el centro del cuerpo */
+    width: 100%; /*Ancho completo de la ventana*/
+    height: 100vh; /* Altura completa de la ventana */
+}
+
+/* . (punto) - Selector de clase
+    El punto se utiliza para seleccionar elementos HTML que tienen un atributo class específico.
+    Las clases son reutilizables, lo que significa que varios elementos pueden compartir la misma clase.
+    En el CSS, se referencia una clase anteponiendo un punto (.) al nombre de la clase.
+*/
+
+
+/* Contenedor principal */
+.container-center{
+    display: grid; /*Hace que el contenedor sea de cuadrícula, permitiendo crear layouts bidimensionales con filas y columnas.*/
+    font-family: comic sans-serif; /*Fuente comic sans-serif de Google*/
+    font-size: 20px; /*Tamaño de la letra*/
+    color: #0a0a0a; /*Color de la letra*/
+    background-color: white; /*Color de fondo del container*/
+    width: 1000px; /* Ancho de la imagen */
+    height: auto; /* Altura automática para mantener la proporción */
+    border-radius: 10px; /* Bordes redondeados */
+    margin-bottom: 10px; /* Espacio debajo de la imagen */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /*Sombra para el container*/
+    
+}   
+
+.container-centerP{
+    text-align: center; /* Alinea los elementos hijos verticalmente en el centro del cuerpo */
+    display: grid; /*Hace que el contenedor sea de cuadrícula, permitiendo crear layouts bidimensionales con filas y columnas.*/
+    font-family: comic sans-serif; /*Fuente comic sans-serif de Google*/
+    font-size: 20px; /*Tamaño de la letra*/
+    color: #0a0a0a; /*Color de la letra*/ 
+    background-color: white; /*Color de fondo del contenedor*/
+    width: 1000px; /* Ancho de la imagen */
+    height: auto; /* Altura automática para mantener la proporción */
+    border-radius: 10px; /* Bordes redondeados */
+    margin-bottom: 10px; /* Espacio debajo de la imagen */
+    margin-left: 10%; /*Margen izquierdo*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /*Sombra para el contenedor*/
+    
+}   
+
+.boton {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande'; /* Fuente Lucida Sanz de Google Fonts, o Lucida Sans, o Lucida Grande */
+    padding: 20px; /* Ajusta el relleno predeterminado del cuerpo del documento */
+    border-radius: 10px; /*Radio del borde*/
+    font-weight: 600; /*Que tan oscura es la letra*/
+    cursor: pointer; /*Cambia el cursor cuando está sobre el botón*/ 
+    font-style: italic; /*Cambia el estilo de la letra*/
+    color: #0a0a0a; /*Color de la letra*/
+    font-size: 50px; /*Tamaño de la letra*/
+    display: block; /*Lo hace un elemento de bloque, ocupando todo el ancho disponible y comenzando en una nueva línea.*/
+}
+
+.luis-button{
+    text-align: left; /* Alinea los elementos hijos verticalmente a la izquierda del cuerpo */
+    background-image:url(mate.png); /*Asigna una imagen como fondo del botón*/
+
+}
+
+.marco-button{
+    text-align: right; /* Alinea los elementos hijos verticalmente a la derecha del cuerpo */
+    background-image:url(doc.png); /*Asigna una imagen como fondo del botón*/
+}
+
+.index-button{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande'; /* Fuente Lucida Sanz de Google Fonts, o Lucida Sans, o Lucida Grande */
+    font-style: italic; /*Cambia el estilo de la letra*/
+    text-align: center; /* Alinea los elementos hijos verticalmente en el centro del cuerpo */
+}
+
+.container-image {
+    text-align: center; /* Alinea los elementos hijos verticalmente en el centro del cuerpo */
+    width: 300px; /* Ancho de la imagen */
+    height: auto; /* Altura automática para mantener la proporción */
+    border-radius: 10px; /* Bordes redondeados */
+    margin-bottom: 20px; /* Espacio debajo de la imagen */
+    margin-left: 5%; /*Margen a la izquierda*/
+    margin-right: 5%; /*Margen a la derecha*/
+}
+
+/* Estilo para el texto descriptivo */
+.container-description {
+    width: 500px; /*Ancho del contenedor*/
+    padding: 20px;/* Ajusta el relleno predeterminado del cuerpo del documento */
+    border-radius: 8px; /*Radio del borde*/
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: left; /* Alinea los elementos hijos verticalmente a la izquierda del cuerpo */
+    color: #555; /* Color del texto */
+    font-size: 20px; /* Tamaño de la fuente */
+    line-height: 1.5; /* Espaciado entre líneas */
+    max-width: 600px; /* Ancho máximo del texto */
+    margin-left: 15%;  /*Centrar y agregar espacio debajo */
+}
+
+
+
+

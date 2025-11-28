@@ -1,0 +1,81 @@
+<!DOCTYPE html> <!-- Tipo del documento -->
+<html lang="es"> <!-- Lenguaje del contenido -->
+
+<!-- Cabecera -->
+<!--
+    Sección esencial que contiene metadatos e información sobre el documento, 
+    pero no se muestra directamente en la página web. Su propósito principal 
+    es proporcionar detalles sobre el documento al navegador y a los motores 
+    de búsqueda, así como enlazar recursos externos como hojas de estilo, 
+    scripts y fuentes.
+-->
+<head>
+    <!-- Codificación de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Ajusta la página a diferentes dispositivos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descripción para motores de búsqueda -->
+    <meta name="description" content="Esta es una página presentando a mis mascotas.">
+
+    <!-- Autor de la página -->
+    <meta name="Yolanda Ximena Sánchez Cervantes"> 
+
+    <!-- Título de la página -->
+    <title>El doc</title> 
+
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Enlace a la fuente de Google Fonts (Roboto) -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+</head>
+
+
+<!-- Cuerpo -->
+<!--
+    Contiene todo el contenido visible de la página web. Es donde se define la estructura y 
+    los elementos que los usuarios ven e interactúan en su navegador.
+-->
+<body>
+    <!-- Contenedor principal para sub-páginas que nos permite tener el contenedor
+    al lado izquierdo. -->
+    <div class="container-centerP">
+
+        <!-- Contenedor con el título de la sub-página. -->
+        <header class="header">
+            <h1>Marco Antonio Reyes Morales</h1>
+        </header>
+
+        <!-- Contenedor con la descripción de Marco. -->
+        <p class="container-description">
+            Marco Antonio Reyes Morales (Alias "El doc") es un estudiante de medicina de signo Leo nacido el 22 de agosto
+            del 2001. 
+            El es una de las personas más inteligentes que conozco, además de ser alguien que se esfuerza mucho desvelandose para estudiar
+            con 1 litro de cafe y un monster en la panza. 
+            A pesar de ser estudiante aún, muchas de las personas que vivieron con nosotros acudían a el cuando tenían alguna dolencia dado a 
+            que muchas veces demostró ser muy buen médico.
+            Actualmente el se encuentra en el internado al norte de la CDMX, pero eso no ha frenado nuestra amistad y los mensajes atacandonos el uno
+            al otro.
+        </p>
+
+        <!-- Botón que nos permite regresar a la página principal. -->
+        <div class="index-button">
+            <p><a href="index.html" >Index</a></p>
+        </div>
+
+        <!-- Botón que nos permite cambiar de color de fondo de la 
+        sub-página. -->
+        <button onclick="cambiarColor()">Cambiar Color</button>
+        <script src="script.js"></script> 
+
+    </div>
+
+    <!-- Imágen de Marco de clase container-image que nos permite colocar
+    la foto de lado derecho de la subpágina. -->
+    <img src="marco.jpeg" alt="Foto de Marco" class="container-image">
+    
+</body>
+</html>
